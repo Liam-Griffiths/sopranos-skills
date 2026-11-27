@@ -1,0 +1,12 @@
+{
+  "name": "sopranos-skills",
+  "owner": { "name": "sopranos-skills" },
+  "description": "Skills for acting as Sopranos characters",
+  "plugins": [
+    {
+      "name": "sopranos-skills",
+      "source": "./",
+      "description": "Act as Sopranos characters, solo or in ensemble scenes."
+    }
+  ]
+}
