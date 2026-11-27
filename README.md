@@ -427,7 +427,7 @@ And it's free. No vig, no nothing. I'm looking into that.
 types this into Claude Code.
 
 ```
-/plugin marketplace add /path/to/sopranos-skills
+/plugin marketplace add Liam-Griffiths/sopranos-skills
 /plugin install sopranos-skills@sopranos-skills
 ```
 
@@ -436,7 +436,8 @@ Two lines. I had a whole first act. You know what I got for it? Stugots.
 Afraid of commitment? One night only, from the terminal.
 
 ```
-claude --plugin-dir /path/to/sopranos-skills
+git clone https://github.com/Liam-Griffiths/sopranos-skills.git
+claude --plugin-dir ./sopranos-skills
 ```
 
 Then he asks about the thing he's been pretending to understand.
